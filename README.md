@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is no longer active. Code should not be deployed as it is woefully out of date. 
+
 # Railsbook
 
 This is my implementation of basic Facebook functionality leveraging Rails 7 and its associated technologies. This application includes:
